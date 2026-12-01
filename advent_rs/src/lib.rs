@@ -6,6 +6,7 @@ mod y2022;
 mod y2023;
 mod y2024;
 mod y2025;
+pub mod y2026;
 
 use std::collections::HashSet;
 use std::convert::TryInto;
